@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sudhanshu Shekhar | Portfolio</title>
+    <meta
+      name="description"
+      content="A personal portfolio for a designer, developer, or builder."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="field" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark">SS</span>
+        <span>Sudhanshu Shekhar</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio</p>
+          <h1 id="hero-title">Sudhanshu Shekhar</h1>
+          <p class="hero-line">
+            I build thoughtful digital experiences that combine clean design,
+            reliable engineering, and a sharp eye for what people actually need.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">View work</a>
+            <a class="button secondary" href="mailto:you@example.com">Email me</a>
+          </div>
+        </div>
+
+        <aside class="profile-panel" aria-label="Profile highlights">
+          <div class="portrait" aria-hidden="true">
+            <span><img src="IMG_6297.png" alt="profile" width="350"></span>
+          </div>
+          <dl class="quick-facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Designer / Developer</dd>
+            </div>
+            <div>
+              <dt>Based in</dt>
+              <dd>Bhubaneshwar</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Web apps, product UI, automation</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-title">Projects with a practical edge</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <figure class="project-media project-image">
+              <img
+                src="./jarvis-voice-assistant.png"
+                alt="Jarvis voice assistant interface with glowing reactor graphic"
+              />
+            </figure>
+            <div class="project-body">
+              <p class="project-type">Voice Assistant</p>
+              <h3>Jarvis Voice Assistant</h3>
+              <p>
+                A personal voice assistant that responds to spoken commands,
+                opens apps or websites, answers basic questions, and helps
+                automate everyday desktop tasks.
+              </p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>Speech Recognition</li>
+                <li>Automation</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media commerce"></div>
+            <div class="project-body">
+              <p class="project-type">Web App Clone</p>
+              <h3>Ecommerce App Clone</h3>
+              <p>
+                A responsive ecommerce interface with product browsing,
+                cart-style interactions, clean product cards, and a checkout
+                flow inspired by modern shopping apps.
+              </p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Responsive UI</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media automate"></div>
+            <div class="project-body">
+              <p class="project-type">AI Project</p>
+              <h3>AI Chat Bot</h3>
+              <p>
+                An interactive chatbot experience that accepts user questions,
+                returns conversational responses, and demonstrates practical
+                use of AI-powered assistance.
+              </p>
+              <ul class="tags">
+                <li>Frontend</li>
+                <li>AI</li>
+                <li>Chat UI</li>
+                <li>APIs</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">Tools and strengths I bring to projects</h2>
+        </div>
+        <div class="skill-list">
+          <article>
+            <h3>Frontend</h3>
+            <p>Building responsive, accessible, and polished web interfaces.</p>
+            <ul class="skill-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Programming</h3>
+            <p>Writing clear logic, solving problems, and working with data.</p>
+            <ul class="skill-tags">
+              <li>Python</li>
+              <li>Java</li>
+              <li>C</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Tools</h3>
+            <p>Using modern development tools to build, debug, and collaborate.</p>
+            <ul class="skill-tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>Figma</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Strengths</h3>
+            <p>Working steadily from idea to finished, usable implementation.</p>
+            <ul class="skill-tags">
+              <li>Problem solving</li>
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Learning fast</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section education" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">Academic foundation and continued learning</h2>
+        </div>
+        <div class="education-list">
+          <article class="education-item">
+            <div>
+              <p class="education-meta">2025 - 2029</p>
+              <h3>Bachelor of Technology in Computer Science</h3>
+              <p class="education-school">Gandhi Engineering College</p>
+            </div>
+            <p>
+              Focused on software engineering, web development, data structures,
+              databases, and practical project work.
+            </p>
+          </article>
+          <article class="education-item">
+            <div>
+              <p class="education-meta">2023 - 2025</p>
+              <h3>Higher Secondary Education</h3>
+              <p class="education-school">Public School </p>
+            </div>
+            <p>
+              Built a strong base in mathematics, computer science, and
+              analytical problem solving.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Calm, curious, and delivery-minded</h2>
+        </div>
+        <p>
+          I like building things that feel simple on the surface and solid
+          underneath. My work blends product thinking, visual polish, and the
+          kind of implementation detail that keeps an idea useful after launch.
+        </p>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s build something useful.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:sudhanshushekhar123.dbg@gmail.com">sudhanshushekhar123.dbg@gmail.com</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/sudhanshu-shekhar-25a617289/" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a class="button secondary" href="https://github.com/sudhanshushekhar123dbg-oss" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
